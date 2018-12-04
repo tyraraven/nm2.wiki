@@ -12,17 +12,21 @@ The last thing you see before you pass out is a green and grey fluid pumping out
 "By Thorin, what are you doing Jarl?" you say, franctically batting away his hands.
 You step back from your suddenly amourous friend, and you realize that the worst has happened.
 Looking closely at Jarl you see his eyes are dead and green streaks, almost live veins line his face.  Somehow Jarl has been taken, and now he's trying to take you.
+
 You step backwards, avoiding your friends clumsy but insistent advances.
+
 "I need to get away, maybe I can go back to the Storage chambers and lock myself in, someone will be along before long and get me out."
+
 With your course of action decided you turn, only to stumble.
-Before you can react Jarl is on you, and presses his mouth into your arm, bitting you with force.  You shreik and kick him off, sending him flying to the other side of the room.(edited)
-You make for the door to storage only to have him come at you again, stronger, faster.  Quickly you shove over a rack near the door, and it hit Jarl solidly in the center, pinning him to the floor next to the doorway.
+Before you can react Jarl is on you, and presses his mouth into your arm, biting you with force.  You shriek and kick him off, sending him flying to the other side of the room. You make for the door to storage only to have him come at you again, stronger, faster.  Quickly you shove over a rack near the door, and it hit Jarl solidly in the center, pinning him to the floor next to the doorway.
+
 You step over Jarl, turn and use your bracelet to order to door to !Lock!
 Quickly you scan the room, "Storage" the door on the left reads, while the door on the right reads "Caretaker"
 But down the hallway you see another door, which you didn't expect.  Not knowing what else to do, and wanting to put distance between yourself and Jarl you head that way.
+
 When you get to the door the plate reads "H-003/H-005"
-You bring your bracelet up to the door and order !UNLOCK!
-but nothing happens.
+You bring your bracelet up to the door and order !UNLOCK! but nothing happens.
+
 Deterred you go back to the storage room and look around.  After unlocking it you found some general supplies, but nothing really to help with your wound or current situation.  But you DO find a nice prybar.
 Having little other options you return to the room and go to work on the door, eventually prying it open, but breaking it in the process.
 But during the process you notice you are starting to bleed so much more heavily, maybe you shouldn't have torn at the door so hard.
