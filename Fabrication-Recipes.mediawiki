@@ -1,0 +1,18 @@
+=Leather Belt=
+1 Leather
+1 Metal
+
+=Leather Satchel=
+4 Leather
+
+=Back pack=
+1x Leather Belt
+1x Leather Bag
+or
+5x Leather
+1x Metal
+
+=Torch=
+2x Wood
+2x Cloth
+
