@@ -34,10 +34,6 @@ Repair/Scavenge (Int)
 
 3 has the innate ability to tear items into their component parts, oftentimes needing no real tools to accomplish the feat.  He can also effect simple repairs of object from the broken parts.
 
-Abilities:
-
-
-
 ==Notable Lines==
 None, YET.
 
