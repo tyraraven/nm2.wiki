@@ -25,12 +25,31 @@ Repair/Scavenge (Int)
 
 3 has the innate ability to tear items into their component parts, oftentimes needing no real tools to accomplish the feat.  He can also effect simple repairs of object from the broken parts.
 
+Abilities:
+
+Enhance Effect: With a Gestalt roll 3 can enhance the effect of any skill check being made by the party, but at the cost of one essence point.
+
+A roll of 1-5: The essence Point is wasted
+A roll of 5-15: The skill adds one to the roll per every party member within 30 feet.
+A roll of 15-19: The skill adds two to the roll per every party member within 30 feet.
+A roll of 20, has an effect yet to be discussed.
+
+Seek: Instead of a standard perception check when 2 walks into a new location she can instead use the "Seek" skill, which will give her information related to Gestalt around her.
+
 ==Notable Lines==
 None, YET.
 
 =5=
 ==Skills==
+Simple Weapons
+Martial Weapons
 ==Proficiencies==
 ==Unique Skill==
+Fabricate
+
+5 has the ability to take component parts, and make new items out of them, particularly if the item was first disassembled by 3 where 5 can see.
+
+Rolls affect the outcome of these fabrication attempts.  
+Known [[Fabrication Recipes]] can be used repeatedly, and rolling a 20 on a given attempt seems to make future attempts against that item easier.
 ==Notable Lines==
 "Well, that doesn't seem very useful", looking at the newly minted manhood of 3.
