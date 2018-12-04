@@ -10,6 +10,15 @@ Arcane
 ==Unique Skill==
 Gestalt (Chr)
 
+Enhance Effect: With a Gestalt roll 3 can enhance the effect of any skill check being made by the party, but at the cost of one essence point.
+
+A roll of 1-5: The essence Point is wasted
+A roll of 5-15: The skill adds one to the roll per every party member within 30 feet.
+A roll of 15-19: The skill adds two to the roll per every party member within 30 feet.
+A roll of 20, has an effect yet to be discussed.
+
+Seek: Instead of a standard perception check when 2 walks into a new location she can instead use the "Seek" skill, which will give her information related to Gestalt around her.
+
 3 is somehow in tune with the world around her, especially in ways that affect the party.
 ==Notable Lines==
 =3=
@@ -27,14 +36,7 @@ Repair/Scavenge (Int)
 
 Abilities:
 
-Enhance Effect: With a Gestalt roll 3 can enhance the effect of any skill check being made by the party, but at the cost of one essence point.
 
-A roll of 1-5: The essence Point is wasted
-A roll of 5-15: The skill adds one to the roll per every party member within 30 feet.
-A roll of 15-19: The skill adds two to the roll per every party member within 30 feet.
-A roll of 20, has an effect yet to be discussed.
-
-Seek: Instead of a standard perception check when 2 walks into a new location she can instead use the "Seek" skill, which will give her information related to Gestalt around her.
 
 ==Notable Lines==
 None, YET.
