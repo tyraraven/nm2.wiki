@@ -1,0 +1,24 @@
+=General=
+==HUD Display==
+Sometimes the bracelets cause words to appear for your eyes alone, when you put one on it says the following:
+Name: X Race: X Gender: X Job: X
+
+How these values are determined remains at this time uncertain.
+
+==Tear it down==
+2 discovered that she likely knew enough about the bracelets that she could likely instruct 3 with how to break it into component parts if he had the right tools.  Additionally she knows the gem on the bracelets acts like a power source, which recharges over time when not in active use.
+
+=!UNLOCK!=
+This seems to interact with the panels you have seen outside of the doors, though in Torun's memories you can see that access is hardly universal.
+
+=!Lock!=
+This locks the doors with panels, though this has yet to be really excercised by the party.
+
+=!Light: Optional: Color Brightness: Value!=
+The bracelet has the ability to emit enough light to see by, and when turned to "Brightness of the sun" flared unexpectedly and quickly before seemingly dimming almost immediately.
+
+=!Bind!=
+When the bracelet is waved at a teleportation circle and the !Bind! command is issued it seems to be able to bind the circle to the bracelets wearer.  This isn't probably terribly useful with only one circle, but with more options will start to open up.
+
+=!Time!=
+Display the time in the HUD display
