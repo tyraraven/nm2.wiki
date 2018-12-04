@@ -57,6 +57,7 @@ Known [[Fabrication Recipes]] can be used repeatedly, and rolling a 20 on a give
 =Jaelendra=
 Race: Half-Elf, Sex: Female, Job: Researcher
 ==Skills==
+
 Martial Arts
 Animal Handling
 Arcane
@@ -68,6 +69,7 @@ None
 =Torun=
 Race: Human, Sex: Male, Job: Laborer
 ==Skills==
+
 Simple Weapons
 Martial Weapons
 ==Unique Skill==
