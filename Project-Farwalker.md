@@ -1,1 +1,4 @@
-Stub for farwalker stuffs.
+* [[Characters]]
+* [[Memories]]
+* [[Unique Skills]]
+* [[Lore]]
