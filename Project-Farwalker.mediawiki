@@ -1,5 +1,7 @@
-[[Characters]]
-[[Memories]]
-[[Lore]]
-[[Fabrication Recipes]]
-[[Bracelet Commands and Lore]]
+__TOC__
+
+=[[Characters]]=
+=[[Memories]]=
+=[[Lore]]=
+=[[Fabrication Recipes]]=
+=[[Bracelet Commands and Lore]]=
