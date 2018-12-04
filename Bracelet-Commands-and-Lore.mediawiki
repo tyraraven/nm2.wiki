@@ -8,7 +8,7 @@ How these values are determined remains at this time uncertain.
 ==Tear it down==
 2 discovered that she likely knew enough about the bracelets that she could likely instruct 3 with how to break it into component parts if he had the right tools.  Additionally she knows the gem on the bracelets acts like a power source, which recharges over time when not in active use.
 
-=!UNLOCK!=
+=!Unlock!=
 This seems to interact with the panels you have seen outside of the doors, though in Torun's memories you can see that access is hardly universal.
 
 =!Lock!=
