@@ -54,6 +54,17 @@ Known [[Fabrication Recipes]] can be used repeatedly, and rolling a 20 on a give
 ==Notable Lines==
 "Well, that doesn't seem very useful", looking at the newly minted manhood of 3.
 
+=Jaelendra=
+Race: Half-Elf, Sex: Female, Job: Researcher
+==Skills==
+Martial Arts
+Animal Handling
+Arcane
+==Unique Skill==
+None
+==Statistic Pool==
+3 Points chosen among the 6 primary stats, but no more than 2 to any given single stat.
+
 =Torun=
 Race: Human, Sex: Male, Job: Laborer
 ==Skills==
