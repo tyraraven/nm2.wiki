@@ -1,5 +1,10 @@
 =[[Characters]]=
+The lovable cast of characters who make up project Farseer.
 =[[Memories]]=
+Are these yours, did you leave them lying around?
 =[[Lore]]=
+Things you know.  
 =[[Fabrication Recipes]]=
+Its like Minecraft.. but more immediately useful.
 =[[Bracelet Commands and Lore]]=
+AKA: Programming your Universal Remote
