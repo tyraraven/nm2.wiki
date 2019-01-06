@@ -20,5 +20,8 @@ The bracelet has the ability to emit enough light to see by, and when turned to 
 =!Bind!=
 When the bracelet is waved at a teleportation circle and the !Bind! command is issued it seems to be able to bind the circle to the bracelets wearer.  This isn't probably terribly useful with only one circle, but with more options will start to open up.
 
+==!Bind: Display!==
+List all available teleportation bindings.
+
 =!Time!=
 Display the time in the HUD display
