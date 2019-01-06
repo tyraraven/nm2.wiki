@@ -21,7 +21,9 @@ A roll of 20, has an effect yet to be discussed.
 
 Seek: Instead of a standard perception check when 2 walks into a new location she can instead use the "Seek" skill, which will give her information related to Gestalt around her.
 
-3 is somehow in tune with the world around her, especially in ways that affect the party.
+After the parties essence pool increased a second time 2 is now able to field synchronize and reconfigure her cohorts (and herself) as if they were interacting with a pod.  This costs 1 essence to perform and requires 5 minutes of meditation.  2 and the party member being reconfigured are vulnerable during this however, so safety should likely be sought first.
+
+2 is somehow in tune with the world around her, especially in ways that affect the party.
 ==Notable Lines==
 =3=
 Three awoke in a small room with a trail of blood leading from a broken door.  In the room were two pedestals, on which he was on one, and 5 another.  When he awoke he knew nothing about the world, but gained basic skills after encountering Tarun.  There 3's spike pierced the mans skull and he was flooded with information.
@@ -35,6 +37,8 @@ None
 Repair/Scavenge (Int)
 
 3 has the innate ability to tear items into their component parts, oftentimes needing no real tools to accomplish the feat.  He can also effect simple repairs of object from the broken parts.
+
+After the parties essence pool increased a second time 3's skill became enhanced.  He can now absorb up 10 units of the materials he is scavenging, and then produce a thrown weapon with them as a bonus action in combat.  Different Materials have different damage and effects.
 
 ==Notable Lines==
 None, YET.
@@ -51,6 +55,9 @@ Fabricate
 
 Rolls affect the outcome of these fabrication attempts.  
 Known [[Fabrication Recipes]] can be used repeatedly, and rolling a 20 on a given attempt seems to make future attempts against that item easier.
+
+After the parties essence pool increased a second time 5 now has the ability to consume raw materials and enhance weapons that the party is carrying in some unidentified way.  Each attempt will consume at least 2 of the raw material, and he is currently limited to enhancing a weapon one time.
+
 ==Notable Lines==
 "Well, that doesn't seem very useful", looking at the newly minted manhood of 3.
 
