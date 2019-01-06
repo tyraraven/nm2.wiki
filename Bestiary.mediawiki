@@ -1,0 +1,25 @@
+=Infected (Human)=
+Normal everyday humans who have been infected by the phage.  Under the control of a Phagemind they become dangerous, using their superior size to corner prey and increase the size of the horde.  Isolated they are a minor inconvenience.
+
+Hp: Roughly 15
+Essence: 2
+
+=Infected Swarm (Rodents)=
+
+A swarm of small mammals riddle with infection.  Under the control of a Phagemind they can seperate and scout out an area.
+
+Hp: Roughly 10
+Essence: Unknown
+
+Since the swarm is made up of many small rodents, its very difficult to deal damage to with normal means.  Fire on the other hand works wonders.
+
+=Ratking=
+
+A horrible abomination made when a swarm of rats unifies, these are the front line fighters of the first Phagemind.
+
+HP: Roughly 20
+Essence: 1
+
+=The First Phagemind=
+
+A small mouse that was infected by a black phage by a "PhageLord", who was ordered to take out the facility from within.  
