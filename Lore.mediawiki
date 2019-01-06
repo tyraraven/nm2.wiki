@@ -19,6 +19,8 @@ Sychronize the specimen that the party member interacting with the pod currently
 Pull the specimens data into yourself, gaining access to its abilities.
 Each specimen give access to a permanent stat boost (up to certain caps) and access to the choices of some aspects of that specimen (For example skills or abilities).  Some specimens also have access to perks.
 
+Details about what is available per specimen is on the [[Characters]] page.
+
 ===Reconfigure===
 Most of the available options are free to choose from any of the specimens you have assimilated to, with some exceptions.
 
