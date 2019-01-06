@@ -38,10 +38,10 @@ The parties total available essence, which became a shared resource when 2 joine
 ==Pool Upgrades==
 Each time the pool upgrades a memory is triggered.  You are not sure whose it is at this point, but each time results in an increase in the parties capabilities.
 
-===First Increase==
+===First Increase===
 The pool went from 3 -> 6 and memories were unlocked of someone living out the memories of multiple professions.  The party each gained respective classes from these memories, that of fighter, rouge and monk.
 
-==Second Increase==
+===Second Increase===
 The pool went from 6 -> 11 and this time the memories were of the same person waking up in a strange ruined room, and then climbing to freedom.
 
 The unique skills of each of the party members were enhanced at this time.
