@@ -63,23 +63,35 @@ After the parties essence pool increased a second time 5 now has the ability to 
 
 =Jaelendra=
 Race: Half-Elf, Sex: Female, Job: Researcher
+== Assimilation Cost ==
+2 Essence, upon assimilation you can gain access to one of Jae's skills (if you don't already have one) as well as her stat pool.  You will also get access to "Female", and "Half-Elf"
+
 ==Skills==
 
-Martial Arts
-Animal Handling
-Arcane
+* Martial Arts
+* Animal Handling
+* Arcane
+
 ==Unique Skill==
 None
+
 ==Statistic Pool==
 3 Points chosen among the 6 primary stats, but no more than 2 to any given single stat.
 
 =Torun=
 Race: Human, Sex: Male, Job: Laborer
+
+== Assimilation Cost ==
+2 Essence, You may choose one of the skills on Torun's list as well as gain access to his stat pool.  You also gain access to "Human" and "Male"
 ==Skills==
 
 Simple Weapons
 Martial Weapons
 ==Unique Skill==
+
+Unique skills can only be taken once in the entire adventure, once they have been consumed that skill is bound to that player permanently.
+
 Repair/Scavenge, Fabrication
+
 ==Statistic Pool==
 3 Points chosen among the 6 primary stats, but no more than 2 to any given single stat.
