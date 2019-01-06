@@ -7,3 +7,25 @@ after several pages of that you see a sentence in a neat script
 
 =The Pods=
 2 when trying to understand the pods was able to detect some relationship between the panels of the pods and the gestalt.  Though what this relationship is hasn't been determined at present.
+
+==Pod Commands==
+The pods seem to have commands that can be accessed by the party, which they can use to customize themselves.  2 also appears to have the ability to replicate this affect in the field.
+
+===Sychronize===
+
+Sychronize the specimen that the party member interacting with the pod currently contains.  This has two effects, 1 the specimen becomes available for the other party members to assimilate, and two options available to that specimen can be swapped around with the "Reconfigure" Option
+
+===Assimilate===
+Pull the specimens data into yourself, gaining access to its abilities.
+Each specimen give access to a permanent stat boost (up to certain caps) and access to the choices of some aspects of that specimen (For example skills or abilities).  Some specimens also have access to perks.
+
+===Reconfigure===
+Most of the available options are free to choose from any of the specimens you have assimilated to, with some exceptions.
+
+====Perks====
+Changing perks has a cost of *Unknown* amounts of essence.
+
+===Maintain===
+When the maintain option is chosen the pod opens back up allows access to a strange device inside of it.  These devices appear to be what is at the core of each other party members and are metal containers heavily bound with magical glyphs.
+
+An inspection of the glyphs wasn't able to completely understand them but there were words like "Bind", "Control", "Subside".  It seems that whatever the purpose of the glyphs is, its to keep something either inside of the container, or perhaps something else outside.
