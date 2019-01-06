@@ -31,3 +31,17 @@ Changing perks has a cost of *Unknown* amounts of essence.
 When the maintain option is chosen the pod opens back up allows access to a strange device inside of it.  These devices appear to be what is at the core of each other party members and are metal containers heavily bound with magical glyphs.
 
 An inspection of the glyphs wasn't able to completely understand them but there were words like "Bind", "Control", "Subside".  It seems that whatever the purpose of the glyphs is, its to keep something either inside of the container, or perhaps something else outside.
+
+=Essence Pool=
+The parties total available essence, which became a shared resource when 2 joined the team.  The pool expands each time you go over the maximum, though this drains the pool in the process.  Some of the parties abilities are driven off of essence, and reconfiguration and assimilation are also done with essence, so this is a resource that likely needs to be managed carefully.
+
+==Pool Upgrades==
+Each time the pool upgrades a memory is triggered.  You are not sure whose it is at this point, but each time results in an increase in the parties capabilities.
+
+===First Increase==
+The pool went from 3 -> 6 and memories were unlocked of someone living out the memories of multiple professions.  The party each gained respective classes from these memories, that of fighter, rouge and monk.
+
+==Second Increase==
+The pool went from 6 -> 11 and this time the memories were of the same person waking up in a strange ruined room, and then climbing to freedom.
+
+The unique skills of each of the party members were enhanced at this time.
