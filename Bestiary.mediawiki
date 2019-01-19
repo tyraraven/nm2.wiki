@@ -13,6 +13,12 @@ Essence: Unknown
 
 Since the swarm is made up of many small rodents, its very difficult to deal damage to with normal means.  Fire on the other hand works wonders.
 
+=Infected - Wolf=
+Hp: Roughly 15
+Essence: 1.5
+
+An infected wolf, it was observed that the alpha wolf seemed to have the ability to focus the attention of the pack against specific targets, exerting a lot of stress and pressure on them.  This caused 5 to panic when it happened.
+
 =Ratking=
 
 A horrible abomination made when a swarm of rats unifies, these are the front line fighters of the first Phagemind.
