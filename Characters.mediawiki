@@ -104,3 +104,17 @@ Athlete
 
 ==Statistic Pool==
 1 Point in Either Dexterity or Constitution, not to exceed 12 gained by assimilation.
+
+=Donag=
+Race: Dwarf, Sex: Male: Job: Black Band
+
+== Assimilation Cost == 
+Unknown essence.  You may choose one of the perks in his pool plus gain access to his stat pool.
+
+==Perks==
+Tough
+Resilient
+Medium Armor Master
+
+==Statistic Pool==
+2 points distributed to Wisdom, Str or Con not to exceed 12 as a stat pool bonus in any single point.
