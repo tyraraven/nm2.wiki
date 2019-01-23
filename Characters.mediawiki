@@ -96,7 +96,7 @@ Repair/Scavenge, Fabrication
 Race: Wolf, Sex: Male, Job: Night Stalker
 
 == Assimilation Cost ==
-Unknown Essence, You may choose one of the perks on "Nips at Shadows" list as well as gain access to his stat pool.  You also gain access to "Wolf" and "Male"
+3 Essence, You may choose one of the perks on "Nips at Shadows" list as well as gain access to his stat pool.  You also gain access to "Wolf" and "Male"
 ==Perks==
 Stalker
 Savage Attacker 
@@ -109,7 +109,7 @@ Athlete
 Race: Dwarf, Sex: Male: Job: Black Band
 
 == Assimilation Cost == 
-Unknown essence.  You may choose one of the perks in his pool plus gain access to his stat pool.
+3 essence.  You may choose one of the perks in his pool plus gain access to his stat pool.
 
 ==Perks==
 Tough
