@@ -61,6 +61,11 @@ After the parties essence pool increased a second time 5 now has the ability to 
 ==Notable Lines==
 "Well, that doesn't seem very useful", looking at the newly minted manhood of 3.
 
+=4=
+==Skills==
+==Proficiency==
+==Unique Skill==
+
 =Jaelendra=
 Race: Half-Elf, Sex: Female, Job: Researcher
 == Assimilation Cost ==
