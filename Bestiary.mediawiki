@@ -4,6 +4,18 @@ Normal everyday humans who have been infected by the phage.  Under the control o
 Hp: Roughly 15
 Essence: 2
 
+= Marionette =
+The thralls of a Ban Sidhe, these infected have increased armor versus their brethren and seem to be able to fight better than uninfected humans if the Ban Sidhe is singing.
+
+Hp: Roughly 10, Essence 2
+
+= Ban Sidhe =
+The Ban Sidhe is a gross corruption of a elven follower of Skoggra.  They take the shape of a twisted evil tree and become rooted to the ground.  Unlike infected encountered up until this point the Ban Sidhe was cunning, and could communicate to the party, drawing them in closer before she struck.
+
+She was able to sing songs that carried power, enhancing the infected that were under her thrall and also appeared to be able to cast arcane spells of power.  She also possessed a sword the party came to know as "Purifying Needle".
+
+Hp: Roughly 35, Essence: 5
+
 =Infected Swarm (Rodents)=
 
 A swarm of small mammals riddle with infection.  Under the control of a Phagemind they can seperate and scout out an area.
