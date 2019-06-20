@@ -124,6 +124,10 @@ Race: Dwarf, Sex: Male: Job: Black Band
 == Assimilation Cost == 
 3 essence.  You may choose one of the perks in his pool plus gain access to his stat pool.
 
+== Skills == 
+
+Martial OR simple weapons
+
 ==Perks==
 Tough
 Resilient
