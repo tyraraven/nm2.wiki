@@ -70,7 +70,7 @@ Religion
 Judgement - 4 has an air of authority about him that makes people trust his judgement in difficult situations.  As a replacement.  4 can make a CHR based roll in judgement to replace ANY conversation based skillcheck against a non-hostile NPC.
 
 ==== Judgement of the Gestalt ====
-4 can focus the power of the Gestalt, and manifest it as a psychic force in the a 10x10 circle around themselves.  This force will heal any creature deemed as an ally of 4 for 1d10 damage, damage any creature deemed an enemy of 4 for 1d10 damage and temporarily disorient any creature that 4 has no strong opinion of one way of the other.  The target can make a DC10 wis savings throw to resist the effects of the disorientation, which lasts for one combat round.
+4 can focus the power of the Gestalt, and manifest it as a psychic force in the a 10x10 circle around themselves.  This force will heal any creature deemed as an ally of 4 for 1d10 damage, damage any creature deemed an enemy of 4 for 1d10 damage and temporarily disorient any creature that 4 has no strong opinion of one way of the other.  The target can make a DC10 wis savings throw to resist the effects of the disorientation, which lasts for one combat round.  This effect costs 5 essence, either from the pool of faith or the parties stores.
 
 Pool of Faith: 4 has a personal pool of essence available to him that can be used to fuel his Gestalt based abilities.  This pool cannot be used presently in any other fashion.  The pool replenishes itself over time, but presently the method of this replenishment is unknown.
 
