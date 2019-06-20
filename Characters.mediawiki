@@ -63,7 +63,9 @@ After the parties essence pool increased a second time 5 now has the ability to 
 
 =4=
 ==Skills==
+A one handed weapon of 4's choice.
 ==Proficiency==
+Religion
 ==Unique Skill==
 Judgement - 4 has an air of authority about him that makes people trust his judgement in difficult situations.  As a replacement.  4 can make a CHR based roll in judgement to replace ANY conversation based skillcheck against a non-hostile NPC.
 
