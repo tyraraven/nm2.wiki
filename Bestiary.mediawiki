@@ -1,10 +1,10 @@
 =Infected (Human)=
 Normal everyday humans who have been infected by the phage.  Under the control of a Phagemind they become dangerous, using their superior size to corner prey and increase the size of the horde.  Isolated they are a minor inconvenience.
 
+Hp: 10, Essence: 1, At least 11 to hit.
+
 = Infected (Dwarf)=
 Dwarves that have been infected slowly turn into stone, where the infection seems to eat them from the inside.  A dwarf is able to be saved by the far walkers if they can expunge the infection before it fully turns them to stone.  Passing close to a dwarven statue causes the infection to break free and attack as a monstrous tentacle, which is quite agile, if rooted to the statue.
-
-Hp: About 8, Essence: 1
 
 Hp: Roughly 15
 Essence: 2
